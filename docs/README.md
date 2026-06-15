@@ -6,6 +6,22 @@
 
 Баженов Артемий 972403
 
+## Как запустить проект
+
+### Установка зависимостей
+
+`pip install -r requirements.txt`
+### Создайте файл .env:
+`OPENROUTER_API_KEY=ваш_ключ`
+`OPENROUTER_MODEL=название_модели`
+
+## Запуск агента
+`python -m src.cli`
+
+## Запуск через Docker
+`docker build -t mindly-agent`  
+`docker run -it --env-file .env mindly-agent`
+
 ## TTFT (Time To First Token)
 
 Выполнил 3 промпта
